@@ -1,0 +1,7 @@
+# Virtual Environment
+ai-service/venv/
+ai-service/env/
+
+# Python Cache
+ai-service/__pycache__/
+ai-service/*.py[cod]

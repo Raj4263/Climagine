@@ -1,0 +1,9 @@
+# Dependencies
+backend/node_modules/
+
+# Local Environment Variables
+backend/.env
+
+# Logs
+backend/npm-debug.log*
+backend/yarn-error.log*
